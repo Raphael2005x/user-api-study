@@ -17,21 +17,25 @@ Este é um projeto de estudo de uma API REST para gerenciamento de usuários, de
 📂 **Estrutura do Projeto**
 ```
 📁 user-api-study
+│ │
 ├── 📁 Modules controllers # Lógica das rotas (cadastro, atualização, etc.)
 │ │ └── express.js
+│ │
 ├── 📁 src
 │ ├── 📁 database # conexão com a data base
 │ │   └── connect.js
+│ │
 │ ├── 📁 Models # modelos de dados
 │ │   └── user.model.js
+│ │
 │ ├── 📁 views
 │ │   └── index.ejs # front principal
 │ │   └── 📁partials
-│ │        └── navbar.ejs # Parte de cima do site
-│ │        └── head # Estilização
-│ │        └── footer.ejs # Parte de baixo do site
+│ │       └── navbar.ejs # Parte de cima do site
+│ │       └── head.ejs # Estilização
+│ │       └── footer.ejs # Parte de baixo do site
 │ │
-└── index.js # Arquivo principal do servidor
+├── index.js # Arquivo principal do servidor
 ├── package.json # Dependências e scripts do projeto
 └── README.md # Documentação do projeto
 ```
